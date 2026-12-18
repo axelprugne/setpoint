@@ -1,0 +1,76 @@
+/* The grid: the parent owns the layout (CSS Grid) */
+.cards {
+  display: grid;
+  gap: 24px;
+}
+
+.cards-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.cards-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+@media (max-width: 780px) {
+  .cards-2,
+  .cards-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* One card: image + title side by side (Flexbox) */
+.card {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+  font-size: 28px;
+  margin: 0;
+}
+
+/* Feature card: icon, title and text stacked (Flexbox in column) */
+.card-feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 32px 24px;
+}
+
+.card-feature i {
+  font-size: 36px;
+  color: #F26B38;
+}
+
+.card-feature h3 {
+  margin: 16px 0 8px 0;
+}
+
+.card-feature p {
+  margin: 0;
+  font-size: 16px;
+}

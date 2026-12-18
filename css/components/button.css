@@ -1,0 +1,49 @@
+/* Base class: the shape shared by every button */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Variants: only what makes each one different */
+.btn-primary {
+  background-color: #F26B38;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #D9531F;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border-color: #F26B38;
+  color: #F26B38;
+}
+
+.btn-secondary:hover {
+  background-color: #F26B38;
+  color: white;
+}
+
+.btn-secondary-white {
+  background-color: transparent;
+  border-color: white;
+  color: white;
+}
+
+.btn-secondary-white:hover {
+  background-color: white;
+  color: #1F1F3D;
+}

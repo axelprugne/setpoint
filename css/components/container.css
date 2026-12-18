@@ -1,0 +1,18 @@
+/* Centers page content in a responsive way */
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+/* From the least specific to the most specific condition */
+@media (max-width: 1100px) {
+  .container {
+    width: 720px;
+  }
+}
+
+@media (max-width: 780px) {
+  .container {
+    width: 90%;
+  }
+}

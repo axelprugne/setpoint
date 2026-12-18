@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetPoint | Find a volleyball game near you</title>
+    <meta name="description" content="SetPoint helps volleyball players find games, teams and courts near them in a few clicks.">
+
+    <!-- Facebook meta tags -->
+    <meta property="og:title" content="SetPoint | Find a volleyball game near you">
+    <meta property="og:image" content="images/background.jpg">
+    <meta property="og:description" content="Find games, teams and courts near you in a few clicks.">
+    <meta property="og:site_name" content="SetPoint">
+
+    <!-- Font Awesome (icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- One unique link: style.css imports all the components -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript: "defer" makes it run once the page is built -->
+    <script src="js/behavior.js" defer></script>
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">
+        <i class="fa-solid fa-volleyball"></i> SetPoint
+      </a>
+      <ul class="navbar-links">
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#cities">Cities</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#join" class="btn btn-primary">Join the beta</a></li>
+      </ul>
+    </nav>
+
+    <!-- Banner (hero section) -->
+    <header class="banner">
+      <div class="container">
+        <h1>Never miss a game again</h1>
+        <h2>SetPoint finds volleyball games, teams and courts near you.</h2>
+        <a href="#join" class="btn btn-primary">Join the beta</a>
+        <a href="#how-it-works" class="btn btn-secondary-white">How it works</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- How it works: a grid of 3 cards -->
+      <section id="how-it-works" class="section">
+        <div class="container">
+          <h2 class="section-title">How it works</h2>
+          <p class="section-subtitle">Three steps from your sofa to the court.</p>
+
+          <div class="cards cards-3">
+            <div class="card-feature">
+              <i class="fa-solid fa-location-dot"></i>
+              <h3>Find a game</h3>
+              <p>See the games happening near you tonight, on sand or indoors, for every level.</p>
+            </div>
+            <div class="card-feature">
+              <i class="fa-solid fa-user-plus"></i>
+              <h3>Join a team</h3>
+              <p>A team is missing a setter or a libero? Book your spot in one click.</p>
+            </div>
+            <div class="card-feature">
+              <i class="fa-solid fa-trophy"></i>
+              <h3>Play &amp; improve</h3>
+              <p>Rate your games, meet new players and join local tournaments.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cities: a grid of cards (image + title with flexbox) -->
+      <section id="cities" class="section section-light">
+        <div class="container">
+          <h2 class="section-title">Already in 6 cities</h2>
+          <p class="section-subtitle">More courts are added every week.</p>
+
+          <div class="cards cards-2">
+            <div class="card">
+              <img src="images/paris.jpg" alt="The Eiffel Tower in Paris">
+              <h3>Paris</h3>
+            </div>
+            <div class="card">
+              <img src="images/lyon.jpg" alt="Fourvière Basilica in Lyon">
+              <h3>Lyon</h3>
+            </div>
+            <div class="card">
+              <img src="images/nantes.jpg" alt="Castle of the Dukes of Brittany in Nantes">
+              <h3>Nantes</h3>
+            </div>
+            <div class="card">
+              <img src="images/marseille.jpg" alt="Notre-Dame de la Garde in Marseille">
+              <h3>Marseille</h3>
+            </div>
+            <div class="card">
+              <img src="images/lille.jpg" alt="Grand-Place and belfry in Lille">
+              <h3>Lille</h3>
+            </div>
+            <div class="card">
+              <img src="images/bordeaux.jpg" alt="Place de la Bourse in Bordeaux">
+              <h3>Bordeaux</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team + copy button (JavaScript listener 2) -->
+      <section id="team" class="section">
+        <div class="container text-center">
+          <h2 class="section-title">Who's behind SetPoint?</h2>
+          <img src="images/axel.jpg" alt="Axel Prugné, founder of SetPoint" class="avatar avatar-large">
+          <h3>Axel Prugné, founder</h3>
+          <p class="team-text">
+            Nationale 3 player and U18 coach. I created SetPoint because finding six people
+            for a game should not take more time than playing it.
+          </p>
+          <p>
+            Contact me: <span class="email">axel.prugne@audencia.com</span>
+          </p>
+          <button class="btn btn-secondary copy-email">
+            <i class="fa-regular fa-copy"></i> <span class="copy-label">Copy my email</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Call to action (JavaScript listener 1) + Typeform -->
+      <section id="join" class="section section-light">
+        <div class="container text-center">
+          <h2 class="section-title page-title">Ready to play?</h2>
+          <button class="btn btn-primary say-hello">I'm in!</button>
+
+          <p class="section-subtitle">Leave your details and get early access to the beta.</p>
+
+          <!-- Typeform: my "SetPoint – Join the beta" form -->
+          <div class="typeform">
+            <div data-tf-widget="vZhDuaOZ" data-tf-opacity="100" data-tf-iframe-props="title=SetPoint - Join the beta" data-tf-transitive-search-params data-tf-medium="snippet" style="width:100%;height:500px;"></div>
+            <script src="https://embed.typeform.com/next/embed.js"></script>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <ul class="footer-links">
+        <li><a href="https://www.instagram.com/axel.prgn/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="https://www.linkedin.com/in/axel-prugn%C3%A9" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        <li><a href="https://github.com/axelprugne" target="_blank"><i class="fa-brands fa-github"></i></a></li>
+      </ul>
+    </footer>
+
+  </body>
+</html>
